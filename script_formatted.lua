@@ -41,7 +41,7 @@ function
                 return b
                 end
             end
-            wait(3) local k= game: GetService("Players") local F= game: GetService("RunService") local i= F[ "RenderStepped"] local m={}
+            task. wait(3) local k= game: GetService("Players") local F= game: GetService("RunService") local i= F[ "RenderStepped"] local m={}
             function
                 m. Connect(P, b) local k= 0 return i: Connect(
                 function
@@ -76,7 +76,7 @@ function
                 function
                     ()
                     if
-                    type(gethui)== "function" and(gethui()): FindFirstChild("SidedwareNL_UI") then(gethui())[ "SidedwareNL_UI"]: Destroy()
+                    false then
                     end
                     if
                     (game: GetService("CoreGui")): FindFirstChild("SidedwareNL_UI") then(game: GetService("CoreGui"))[ "SidedwareNL_UI"]: Destroy()
@@ -233,7 +233,7 @@ function
                     function
                         ()
                         if
-                        type(gethui)== "function" then h= gethui()
+                        false then h= game: GetService("CoreGui")
                         elseif
                         (game: GetService("CoreGui")): FindFirstChild("RobloxGui") then h= game: GetService("CoreGui")
                         end
@@ -5678,7 +5678,7 @@ function
                                                                                                                                                                                                                                                                                                                                                                                                                                                                         end
                                                                                                                                                                                                                                                                                                                                                                                                                                                                         local
                                                                                                                                                                                                                                                                                                                                                                                                                                                                         function
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                        DR() wait(15) TR("<font color='#38A8FF'>[KZ]</font> JumpStats Chat initialized.")
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                        DR() task. wait(15) TR("<font color='#38A8FF'>[KZ]</font> JumpStats Chat initialized.")
                                                                                                                                                                                                                                                                                                                                                                                                                                                                         end
                                                                                                                                                                                                                                                                                                                                                                                                                                                                         G(F[ "Heartbeat"]: Connect(
                                                                                                                                                                                                                                                                                                                                                                                                                                                                         function
